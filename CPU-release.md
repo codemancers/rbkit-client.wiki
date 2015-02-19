@@ -3,3 +3,4 @@
 3. Expose trace and data enable/disable actions to the client.
 4. Make Qt tree unlimited drill down control for view call tree.
 5. Storing the CPU profiling information and construct the call graph.
+6. Redo the dashboard and make CPU profiling first page.
